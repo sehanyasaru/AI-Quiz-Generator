@@ -1,0 +1,112 @@
+/* LearnX AI Quiz Gen - gold theme. */
+
+.learnx-qg {
+    --lqg-gold-deep:  #6b4f00;  /* deepest bronze - panel bars, headings */
+    --lqg-gold-dark:  #8a6d1f;  /* dark gold - labels */
+    --lqg-gold:       #a67c00;  /* solid gold - buttons */
+    --lqg-gold-mid:   #c9a227;  /* metallic gold - accents */
+    --lqg-gold-bright:#d4af37;  /* bright gold - rules */
+    --lqg-gold-light: #fdf8e7;  /* pale gold wash - card headers */
+    --lqg-gold-line:  #e8d9a0;  /* gold hairline - borders */
+    --lqg-white:      #ffffff;
+    --lqg-red:        #9b2c2c;
+}
+
+/* ── Panels ─────────────────────────────────────────────────────────────── */
+.learnx-qg .lqg-panel {
+    border: 1px solid var(--lqg-gold-line);
+    border-radius: 10px;
+    background: var(--lqg-white);
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 3px rgba(107, 79, 0, .07);
+}
+.learnx-qg .lqg-panel-head {
+    background: var(--lqg-gold-deep);
+    color: var(--lqg-white);
+    border-radius: 10px 10px 0 0;
+    padding: 12px 18px;
+    margin: -18px -18px 18px -18px;
+    font-weight: 600;
+    letter-spacing: .2px;
+}
+
+/* ── Buttons ────────────────────────────────────────────────────────────── */
+.learnx-qg .lqg-btn {
+    display: inline-block;
+    background: var(--lqg-gold);
+    color: var(--lqg-white);
+    border: 1px solid var(--lqg-gold);
+    border-radius: 6px;
+    padding: 9px 18px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+.learnx-qg .lqg-btn:hover { background: var(--lqg-gold-deep); border-color: var(--lqg-gold-deep); color: var(--lqg-white); text-decoration: none; }
+.learnx-qg .lqg-btn-outline { background: var(--lqg-white); color: var(--lqg-gold); border: 1px solid var(--lqg-gold); }
+.learnx-qg .lqg-btn-outline:hover { background: var(--lqg-gold-light); color: var(--lqg-gold-deep); }
+.learnx-qg .lqg-btn-danger { background: var(--lqg-white); color: var(--lqg-red); border: 1px solid var(--lqg-red); }
+.learnx-qg .lqg-btn-danger:hover { background: var(--lqg-red); color: var(--lqg-white); }
+
+/* ── Tabs ───────────────────────────────────────────────────────────────── */
+.learnx-qg .lqg-tabs { border-bottom: 2px solid var(--lqg-gold-line); margin-bottom: 18px; padding-left: 0; }
+.learnx-qg .lqg-tabs .nav-link { color: var(--lqg-gold); }
+.learnx-qg .lqg-tabs .nav-link.active { color: var(--lqg-gold-deep); border-color: var(--lqg-gold-line) var(--lqg-gold-line) var(--lqg-white); font-weight: 600; }
+
+/* ── Question cards ─────────────────────────────────────────────────────── */
+.learnx-qg .lqg-q {
+    border: 1px solid var(--lqg-gold-line);
+    border-left: 4px solid var(--lqg-gold-mid);
+    border-radius: 8px;
+    margin-bottom: 14px;
+    background: var(--lqg-white);
+}
+.learnx-qg .lqg-q-head {
+    background: var(--lqg-gold-light);
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--lqg-gold-line);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.learnx-qg .lqg-q-body { padding: 14px; }
+.learnx-qg .lqg-q-num { font-weight: 700; color: var(--lqg-gold-deep); margin-right: 4px; }
+
+/* ── Badges ─────────────────────────────────────────────────────────────── */
+.learnx-qg .lqg-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 11px;
+    background: var(--lqg-gold);
+    color: var(--lqg-white);
+    text-transform: uppercase;
+    letter-spacing: .3px;
+}
+.learnx-qg .lqg-badge-easy   { background: var(--lqg-gold-bright); color: #3d2e00; }
+.learnx-qg .lqg-badge-medium { background: var(--lqg-gold); color: var(--lqg-white); }
+.learnx-qg .lqg-badge-hard   { background: var(--lqg-gold-deep); color: var(--lqg-white); }
+.learnx-qg .lqg-badge-mixed  { background: var(--lqg-gold-dark); color: var(--lqg-white); }
+.learnx-qg .lqg-badge-diff   { background: var(--lqg-gold-dark); }
+
+/* ── Answers / options ──────────────────────────────────────────────────── */
+.learnx-qg .lqg-opt { padding: 5px 0 5px 14px; border-bottom: 1px solid #faf6ea; }
+.learnx-qg .lqg-opt:last-child { border-bottom: 0; }
+.learnx-qg .lqg-correct { color: var(--lqg-gold-deep); font-weight: 600; }
+.learnx-qg .lqg-label { font-weight: 600; color: var(--lqg-gold-dark); }
+.learnx-qg .lqg-pair { padding: 4px 0 4px 14px; }
+.learnx-qg .lqg-arrow { color: var(--lqg-gold-mid); font-weight: 700; }
+
+/* ── Form focus ring ────────────────────────────────────────────────────── */
+.learnx-qg .form-control:focus, .learnx-qg select:focus {
+    border-color: var(--lqg-gold-mid);
+    box-shadow: 0 0 0 .2rem rgba(201, 162, 39, .25);
+}
+
+/* ── Block body ─────────────────────────────────────────────────────────── */
+.learnx-qg-block { text-align: center; }
+.learnx-qg-block .lqg-logo { font-weight: 700; color: var(--lqg-gold-deep); margin-bottom: 6px; }
+.learnx-qg-block .lqg-sub { font-size: 12px; color: #7a6a45; margin-bottom: 12px; }
